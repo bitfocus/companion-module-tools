@@ -261,13 +261,12 @@ export async function buildPackage<M>(
 	tgzFile += '.tgz'
 	console.log('Writing compressed package output to', tgzFile)
 
-	await tar
-		.create(
-			{
-				gzip: true,
-				cwd: 'pkg',
-			},
-			[innerFolderName],
-		)
-		.pipe(fs.createWriteStream(tgzFile))
+	await tar.create(
+		{
+			gzip: true,
+			cwd: 'pkg',
+			file: tgzFile,
+		},
+		[innerFolderName],
+	)
 }
