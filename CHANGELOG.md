@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.2](https://github.com/bitfocus/companion-module-tools/compare/v3.2.1...v3.2.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* update tar to v8 ([b34534d](https://github.com/bitfocus/companion-module-tools/commit/b34534d3bd04f5347257dbf16b04f9c6952fce2b))
+
 ## [3.2.1](https://github.com/bitfocus/companion-module-tools/compare/v3.2.0...v3.2.1) (2026-11-13)
 
 
