@@ -1,0 +1,9 @@
+{
+	"extends": "./recommended.json",
+	"compilerOptions": {
+		"noEmit": true,
+		"verbatimModuleSyntax": true,
+		"erasableSyntaxOnly": true,
+		"allowImportingTsExtensions": true
+	}
+}

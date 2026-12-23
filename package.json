@@ -28,6 +28,7 @@
 		"./tsconfig/node22/recommended.json": "./tsconfig/node22/recommended.json",
 		"./tsconfig/node22/recommended-esm.json": "./tsconfig/node22/recommended-esm.json",
 		"./tsconfig/node26/recommended.json": "./tsconfig/node26/recommended.json",
+		"./tsconfig/node26/strip-types.json": "./tsconfig/node26/strip-types.json",
 		"./.prettierrc.json": "./.prettierrc.json",
 		"./build-config": "./dist/build-config.js"
 	},
